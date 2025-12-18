@@ -167,12 +167,6 @@ http://localhost:8501
 ---
 
 ## 👤 Author
-**Name:** Yash Nema 
-**Project:** Interview Task 1 — AI Agent (LangGraph-style RAG)  
-**Date:** November 2025  
+**Name:** Harsh Gupta 
 
----
-
-## 📜 License
-All rights reserved © 2025 — Ash Nicolus.
 
