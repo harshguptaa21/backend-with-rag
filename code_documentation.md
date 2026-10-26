@@ -215,7 +215,7 @@ This project emphasizes:
 ---
 
 ## 👤 Author
-**Yash Nema**  
+**Harsh Gupta**  
 *Interview Task 1 — LangGraph-style RAG Agent*  
 November 2025
 
